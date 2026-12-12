@@ -3,9 +3,12 @@
 Hayden Hermolin 115790230\
 Ruien Wu 125934265
 ### A short summary of your AI topic
-
+How is AI affecting programming and how do local and cloud AI platforms compare?
 ### Key findings from your research
-
+- Prevalence of local AI models
+- Speed of AI model development
+- Cloud AI performance
+- Cloud AI restrictions
 ### YouTube video link — must be set to PUBLIC
 [Video Link](https://youtube.com)
 ### Your final discussion question
