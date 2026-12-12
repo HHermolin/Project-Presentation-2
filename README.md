@@ -10,7 +10,7 @@ How is AI affecting programming and how do local and cloud AI platforms compare?
 - Cloud AI performance
 - Cloud AI restrictions
 ### YouTube video link — must be set to PUBLIC
-[Video Link](https://youtube.com)
+[Video Link](https://youtu.be/pqlg0VuVu6g)
 ### Your final discussion question
 If local AI becomes as powerful as cloud AI, would developers still need cloud AI services?
 ### Links to your AI evaluation files
