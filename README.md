@@ -9,7 +9,7 @@ Ruien Wu 125934265
 ### YouTube video link — must be set to PUBLIC
 [Video Link](https://youtube.com)
 ### Your final discussion question
-
+If local AI becomes as powerful as cloud AI, would developers still need cloud AI services?
 ### Links to your AI evaluation files
 
 ### All sources and references
