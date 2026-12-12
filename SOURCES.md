@@ -5,4 +5,5 @@ Hayden
 4. https://gemini.google/subscriptions/
 
 Ruien
-1. https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
+1. https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math/
+2. https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
