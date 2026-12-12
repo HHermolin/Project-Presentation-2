@@ -14,7 +14,7 @@ How is AI affecting programming and how do local and cloud AI platforms compare?
 ### Your final discussion question
 If local AI becomes as powerful as cloud AI, would developers still need cloud AI services?
 ### Links to your AI evaluation files
-[ai-evaluation.md](https://github.com/HHermolin/Project-Presentation-2/tree/main/ai-evaluation)
+[ai-evaluation](https://github.com/HHermolin/Project-Presentation-2/tree/main/ai-evaluation)
 ### All sources and references
 #### Hayden
     https://insiderllm.com/guides/best-local-coding-models-2026/
