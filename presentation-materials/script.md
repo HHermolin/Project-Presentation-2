@@ -7,6 +7,7 @@ Local AI models like Gemma, gpt-oss and DeepSeek, are open-source models that ca
 For development, deciding whether to use a cloud or local model depends on the needs of the project, deadlines, and budget constraints. Both options have their benefits but local AI offers the most control, stability and security which makes it the better choice in many cases when developing proprietary applications.
 
 **Ruien**
+
 In April 2026, Google released Gemma 4, a new generation of open-weight AI models that can run on local hardware. This reveals that local AI is becoming more competitive with cloud AI.
 
 In practice, developers can combine both options by using local AI for sensitive code and cloud AI for complcate programming tasks. This approach offers a balance between privacy, performance, and cost.
