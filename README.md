@@ -24,3 +24,4 @@ If local AI becomes as powerful as cloud AI, would developers still need cloud A
 #### Ruien
     https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math/
     https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
+    https://arstechnica.com/ai/2026/05/googles-gemma-4-open-ai-models-use-speculative-decoding-to-get-up-to-3x-faster/
