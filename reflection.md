@@ -31,7 +31,8 @@ A4. Do You Agree With the AI's Grade?
     Do you think the AI's suggested grade is fair? Why or why not?
     Was there anything the AI said that surprised you?
     Was there anything the AI got wrong, missed, or misunderstood about your project?
-
+I think both models gave fair assessments of the project given the state of the project and what the models were capable of reviewing. The models both gave reasons and closely agreed on scores which points to a agreeable median both models were able to infer. What suprised me was the models ability to fetch brand new information from the internet and infer and reason upon it effectively and accurately. Additionally, both models having such similar scoring was also a surprise and was not the kind of variance I would expect when prompting separate models from two completely different companies. Meta's Muse Spark 1.3 didn't seem to fully understand the part about the reflection and AI evaluation not being complete as it listed them as weaknesses despite the fact that they were not and could not be completed when the prompt was given which was explained briefly in the prompt.\
+\
 A5. What Would You Do Differently?
 
     Based on what the AI told you, is there anything you would change if you could redo the project?
