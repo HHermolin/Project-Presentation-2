@@ -58,7 +58,6 @@ Please provide:
 - Any other comments you think are useful
 ```
 #### Response
-```
 Project evaluation: AI Programming – Local vs. Cloud AI
 
 Repository: HHermolin/Project-Presentation-2 (https://github.com/HHermolin/Project-Presentation-2?utm_source=chatgpt.com) Video: YouTube presentation (https://youtu.be/pqlg0VuVu6g?utm_source=chatgpt.com)
@@ -223,4 +222,3 @@ My main recommendation is to give the students the opportunity to complete the f
 I would also recommend checking the actual video before finalizing the Content & Presentation score, particularly the time limit and participation requirements.
 
 Final instructor judgment: Based on the material I could verify, I would describe this as a good project foundation with room for improvement in GitHub collaboration. I would reserve judgment on the final overall grade until the AI evaluation, reflection, and video review are complete.
-```
