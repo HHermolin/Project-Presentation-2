@@ -5,18 +5,18 @@ What happened when you asked AI to grade your project?
 A1. AI Model 1 — Summary
 
     Which AI model did you use? (name and version if known)
-    What score did it suggest for each category?
-    What were its main strengths comments?
-    What did it say you should improve?
+    What score did it suggest for each category? 17 15
+    What were its main strengths comments? topic selection, repository organization, and research evidence
+    What did it say you should improve? GitHub collaboration, and make the societal implications of the topic more explicit
     
 We used OpenAI's GPT-6 as our first model. For content and presentation the model suggested a provisional score of 17/25, for GitHub collaboration the model suggested a score of 15/25, and for AI evaluation setup and reflation quality the model suggested the scores be pending as those parts of the project are completed after the prompts are sent. The models chosen strengths were topic selection, repository organization, and research evidence. The model suggested we improve GitHub collaboration, and make the societal implications of the topic more explicit.\
 \
 A2. AI Model 2 — Summary
 
     Which AI model did you use? (name and version if known)
-    What score did it suggest for each category?
-    What were its main strengths comments?
-    What did it say you should improve?
+    What score did it suggest for each category? 17 18 8
+    What were its main strengths comments? topic choice, repository organization, and choice of discussion question
+    What did it say you should improve? GitHub collaboration and complete the AI evaluation and reflection
 We used Meta's Muse Spark 1.3 as our second model. For content and presentation the model suggested a score of 17/25, for GitHub collaboration the model suggested a score of 18/25, for AI evaluation setup the model suggested a provisional score of 8 and for reflation quality the model suggested the score be pending. The model's chosen strengths were our topic choice, repository organization, and choice of discussion question. The model suggested we could improve our GitHub collaboration and complete the AI evaluation and reflection.\
 \
 A3. Comparison — What Was Similar? What Was Different?
@@ -24,7 +24,8 @@ A3. Comparison — What Was Similar? What Was Different?
     Where did the two AI models agree?
     Where did they disagree?
     Did one AI give more useful or detailed feedback than the other? Why do you think that is?
-
+Both models gave similar responses and agreed on quite a lot. Both models gave very similar scores for the content & presentation and GitHub collaboration topics, both models chose topic selection and repository organization as strengths, and both models highlighted GitHub collaboration as an area of improvement. The models didn't explicitly disagree on any one obervation but did have some differences in response in the strengths and weaknesses portion. Both models gave very detailed responses but GPT-6 understood more clearly the limitations of the project in the state it was reviewed in which made it's response more relevant. Because OpenAI has more experience in the AI industry it's possible their model is more capable at inferring certain things and able to apply it's reasoning more effectively in it's responses.\
+\
 A4. Do You Agree With the AI's Grade?
 
     Do you think the AI's suggested grade is fair? Why or why not?
