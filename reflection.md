@@ -37,7 +37,8 @@ A5. What Would You Do Differently?
 
     Based on what the AI told you, is there anything you would change if you could redo the project?
     Is there anything the AI suggested that you think is NOT worth changing? Explain why.
-
+Based on what the AI told us we would likely improve our GitHub collaboration, and possibly expand on our topic more. Most of the advice the models gave were relevant and helpful, therefore there is not much advice that was actively harmful and better off ignoring.\
+\
 Part B — AI Research Assistance Reflection
 
 How did AI help you (or not help you) while you were working on this project?
