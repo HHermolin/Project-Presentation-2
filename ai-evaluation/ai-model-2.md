@@ -58,7 +58,7 @@ Please provide:
 - Any other comments you think are useful
 ```
 #### Response
-```
+
 # Provisional Evaluation: Local vs. Cloud AI Programming
 
 **Important limitation:** I could review the GitHub repository structure and README, but I could not fully verify the video’s exact runtime, speaker participation, per-member commit history, branches/pull requests, Discussion board activity, or the contents of the `ai-evaluation/` and `reflection.md` files from the links provided. The scores below are therefore a **snapshot based on visible evidence**, not a final grade. Categories 3 and 4 are scored as currently submitted, per your note that they are not yet complete.
@@ -141,4 +141,3 @@ Do **not** treat this 0 as a judgment of quality; treat it as “missing at time
 If you intend this AI evaluation to count as one of the two required models, tell students explicitly whether this response can be saved as “AI Model 1” and what they must still add for “AI Model 2.” Otherwise, students may mistakenly assume this single evaluation completes Category 3.
 
 **Suggested final grade if resubmitted complete:** If Categories 3 and 4 are completed well and the video/collaboration evidence checks out, this project could reasonably move into the **75–88 / 100** range. As currently submitted, the provisional total is **43 / 100**, driven almost entirely by the missing reflection and incomplete AI evaluation.
-```
