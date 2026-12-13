@@ -1,5 +1,5 @@
 # Meta AI
-#### Prompt
+## Prompt
 ```
 You are a college instructor evaluating a student group project for a basic 
 computer science course about artificial intelligence.
@@ -57,9 +57,8 @@ Please provide:
 - 2–3 specific areas that could be improved
 - Any other comments you think are useful
 ```
-#### Response
-
-# Provisional Evaluation: Local vs. Cloud AI Programming
+## Response
+## Provisional Evaluation: Local vs. Cloud AI Programming
 
 **Important limitation:** I could review the GitHub repository structure and README, but I could not fully verify the video’s exact runtime, speaker participation, per-member commit history, branches/pull requests, Discussion board activity, or the contents of the `ai-evaluation/` and `reflection.md` files from the links provided. The scores below are therefore a **snapshot based on visible evidence**, not a final grade. Categories 3 and 4 are scored as currently submitted, per your note that they are not yet complete.
 
