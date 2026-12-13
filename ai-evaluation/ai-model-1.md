@@ -1,4 +1,4 @@
-#### Prompt 1
+#### Prompt
 ```
 You are a college instructor evaluating a student group project for a basic 
 computer science course about artificial intelligence.
@@ -6,6 +6,8 @@ computer science course about artificial intelligence.
 Please review the project at the links below and suggest a grade using the 
 rubric I have provided. Give me a score for each category, an overall 
 suggested grade, specific strengths, and areas to improve.
+Please also consider that the AI evaluation and reflection are not completed
+yet as this prompt is part of the project.
 
 **GitHub Repository:** [https://github.com/HHermolin/Project-Presentation-2]
 **YouTube Video:** [https://youtu.be/pqlg0VuVu6g]
@@ -53,4 +55,7 @@ Please provide:
 - 2–3 specific strengths of this project
 - 2–3 specific areas that could be improved
 - Any other comments you think are useful
+```
+#### Response
+```
 ```
