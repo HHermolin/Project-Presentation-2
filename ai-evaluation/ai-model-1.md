@@ -8,7 +8,7 @@ rubric I have provided. Give me a score for each category, an overall
 suggested grade, specific strengths, and areas to improve.
 
 **GitHub Repository:** [https://github.com/HHermolin/Project-Presentation-2]
-**YouTube Video:** [https://youtube.com/]
+**YouTube Video:** [https://youtu.be/pqlg0VuVu6g]
 
 ---
 
