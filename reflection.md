@@ -8,14 +8,17 @@ A1. AI Model 1 — Summary
     What score did it suggest for each category?
     What were its main strengths comments?
     What did it say you should improve?
-
+    
+We used OpenAI's GPT-6 as our first model. For content and presentation the model suggested a provisional score of 17/25, for GitHub collaboration the model suggested a score of 15/25, and for AI evaluation setup and reflation quality the model suggested the scores be pending as those parts of the project are completed after the prompts are sent. The models chosen strengths were topic selection, repository organization, and research evidence. The model suggested we improve GitHub collaboration, and make the societal implications of the topic more explicit.\
+\
 A2. AI Model 2 — Summary
 
     Which AI model did you use? (name and version if known)
     What score did it suggest for each category?
     What were its main strengths comments?
     What did it say you should improve?
-
+We used Meta's Muse Spark 1.3 as our second model. For content and presentation the model suggested a score of 17/25, for GitHub collaboration the model suggested a score of 18/25, for AI evaluation setup the model suggested a provisional score of 8 and for reflation quality the model suggested the score be pending. The model's chosen strengths were our topic choice, repository organization, and choice of discussion question. The model suggested we could improve our GitHub collaboration and complete the AI evaluation and reflection.\
+\
 A3. Comparison — What Was Similar? What Was Different?
 
     Where did the two AI models agree?
