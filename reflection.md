@@ -47,20 +47,23 @@ B1. How You Used AI During Research
 
     Which AI tools did you use during the research phase? (e.g., ChatGPT, Claude, Gemini, Copilot, Perplexity, etc.)
     What specific tasks did you use AI for? (e.g., finding facts, summarizing news articles, brainstorming topic ideas, writing or editing a draft, making slides, preparing questions)
+We used ChatGPT to barinstorm a part of ideas of our presentation and reviewed our script. We worked on the research and wrote the script on our own, while AI helped us to check the idea and stucture is clear and loogical.
 
 B2. What Worked Well
 
     What was the most useful thing an AI did for your group?
     Can you give a specific example? (What did you ask? What did it give you that was actually helpful?)
+The most important thing is our idea organization done by ChatGPT. We asked ChatGPT what aspects can we compare Local and Cloud AI coding. It suggested from several perspective, such as, performence, privacy, cost, which make us much easier on making the presentation ouline. 
 
 B3. What Did Not Work Well
 
     Were there any times the AI gave you incorrect, outdated, or unhelpful information?
     What did you have to double-check, correct, or do yourself instead?
     Give at least one specific example.
-
+I think some of the information and details provided by AI wasnot accurate as we expected. And it also was not relevant enough from our topic. Some of the suggest source did not direct support our argument when we were trying to the supporting source for local AI models. So we should figure it out by ourselves.
 B4. Overall Reflection
 
     How did using AI change the way your group worked on this project?
     If you did a similar project next time, would you use AI the same way? Would you do anything differently?
     What is the most important thing this experience taught you about AI as a tool?
+AI helped us improve our ideas and review the presentation more effectively. If we did a similar one again, I think I would use AI the same way, but we need to be more careful to the informations and suggestions AI provided. The most important thing from this experience is that AI is powerful and effeient for some of jobs, but independent research and critical thinking is still important.
