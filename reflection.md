@@ -61,6 +61,7 @@ B3. What Did Not Work Well
     What did you have to double-check, correct, or do yourself instead?
     Give at least one specific example.
 I think some of the information and details provided by AI wasnot accurate as we expected. And it also was not relevant enough from our topic. Some of the suggest source did not direct support our argument when we were trying to the supporting source for local AI models. So we should figure it out by ourselves.
+
 B4. Overall Reflection
 
     How did using AI change the way your group worked on this project?
